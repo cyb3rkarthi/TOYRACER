@@ -1,0 +1,1 @@
+The original first-version files style.css, script.js and images/ are retained as a backup from the earlier homepage/collection draft. The new complete site uses assets/css/main.css, assets/js/main.js and assets/images/.

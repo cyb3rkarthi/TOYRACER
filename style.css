@@ -1,0 +1,53 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#fff;font-family:Arial,sans-serif;overflow-x:hidden}
+.navbar{width:100%;padding:25px 7%;display:flex;justify-content:space-between;align-items:center;position:absolute;top:0;left:0;z-index:10}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:#fff;text-decoration:none}
+.logo span{color:#ff2020}
+nav{display:flex;gap:35px}
+nav a{color:#fff;text-decoration:none;font-size:12px;letter-spacing:2px;transition:.3s}
+nav a:hover{color:#ff2020}
+.nav-btn{border:1px solid #ff2020;padding:12px 25px;color:#fff;text-decoration:none;font-size:12px}
+.hero{height:100vh;min-height:600px;position:relative;display:flex;align-items:center;overflow:hidden}
+.car-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#111}
+.video-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.18)),linear-gradient(0deg,rgba(0,0,0,.65),transparent 55%)}
+.hero-content{position:relative;z-index:2;padding-left:9%;max-width:750px;animation:reveal 1.2s ease}
+.tagline{color:#ff2525;font-size:13px;letter-spacing:5px;font-weight:bold;margin-bottom:22px}
+.hero h1{font-size:clamp(55px,9vw,115px);font-weight:900;line-height:.95;letter-spacing:-4px}
+.hero h1 span,.cars-section h2 span,.about-section h2 span{color:#ff2020}
+.description{color:#ccc;font-size:15px;line-height:1.8;margin:25px 0 35px;max-width:420px}
+.main-btn{display:inline-block;background:#ff2020;color:#fff;padding:16px 30px;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:2px;transition:.3s}
+.main-btn:hover{background:#fff;color:#000;transform:translateY(-4px)}
+.hero-bottom{position:absolute;z-index:2;bottom:30px;left:7%;right:7%;display:flex;justify-content:space-between;color:#ddd;font-size:10px;letter-spacing:2px}
+.scroll-indicator{position:absolute;right:7%;bottom:30px;z-index:2;font-size:10px;letter-spacing:2px;display:flex;gap:12px;align-items:center}
+.scroll-indicator span{color:#ff2020;font-size:20px;animation:bounce 1s infinite}
+.cars-section{padding:120px 8%;background:#101010;text-align:center}
+.cars-section h2{font-size:clamp(32px,5vw,60px);margin-bottom:55px}
+.car-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;text-align:left}
+.car-card{min-height:300px;padding:35px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:1px solid #333;transition:.4s}
+.red-card{background:radial-gradient(circle at 70% 30%,#782020,#191010 65%)}
+.black-card{background:radial-gradient(circle at 70% 30%,#444,#101010 65%)}
+.car-card:hover{transform:translateY(-10px);border-color:#ff2020}
+.car-number{position:absolute;top:25px;right:30px;color:#ff2020;font-size:50px;font-weight:900;opacity:.5}
+.car-card h3{font-size:30px;margin-bottom:10px}
+.car-card p{color:#ccc;margin-bottom:20px}
+.car-card span{color:#ff2020;font-size:11px;letter-spacing:3px}
+.about-section{text-align:center;padding:130px 20px;background:#080808}
+.about-section h2{font-size:clamp(40px,7vw,85px);line-height:1.1;margin-bottom:25px}
+.about-section>p:not(.tagline){color:#aaa;line-height:1.8;margin:0 auto 30px;max-width:500px}
+footer{padding:25px;text-align:center;background:#111;color:#777;font-size:11px;letter-spacing:2px}
+@keyframes reveal{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+/* ADDITIONAL SCROLL REVEAL CSS: keep this at the very bottom */
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:768px){
+ .navbar{padding:20px 5%} nav{gap:12px} nav a{font-size:9px}
+ .nav-btn{display:none}.hero-content{padding:0 7%}
+ .hero h1{letter-spacing:-2px}.hero-bottom{font-size:8px}
+ .scroll-indicator{display:none}.car-grid{grid-template-columns:1fr}
+ .cars-section{padding:80px 6%}
+}
+@media(max-width:400px){.logo{font-size:18px}nav{gap:9px}nav a{font-size:8px}}

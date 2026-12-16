@@ -1,0 +1,10 @@
+{
+  "name": "toyracer-luxury-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TOYRACER premium multi-page static website",
+  "scripts": {
+    "start": "npx serve .",
+    "check": "node --check assets/js/main.js"
+  }
+}
